@@ -3,8 +3,8 @@ Digital Market Telegram Shop Bot
 Requires: python-telegram-bot>=20,<23
 Run:
     pip install "python-telegram-bot>=20,<23"
-    export BOT_TOKEN="..."
-    export ADMIN_ID="123456789"
+    export BOT_TOKEN="9290334894:AAEz8jznJYO8Z9JxlIOeXAsn7Y5lxdHtGxE "
+    export ADMIN_ID="8808334623"
     python bot_advanced.py
 
 Optional:
